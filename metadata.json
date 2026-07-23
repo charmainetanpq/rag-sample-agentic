@@ -1,0 +1,6 @@
+{
+  "name": "TradingView Markets",
+  "description": "Financial market overview, live stock & crypto indices, real-time asset tracking, search, and market intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
